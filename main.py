@@ -1,11 +1,11 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date, timedelta
 import logging
-from pathlib import Path
 import sys
 import time
+from datetime import date, timedelta
+from pathlib import Path
 
 import requests
 import urllib3
